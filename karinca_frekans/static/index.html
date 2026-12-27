@@ -1,0 +1,519 @@
+<!--
+  Karınca-Frekans TÜBİTAK Projesi — Sadeleştirilmiş Etkileşimli Arayüz
+  Destek ve Kaynak Beyanı (TÜBİTAK Şeffaflık Bildirimi):
+    Bu arayüz dosyası, yapay zeka asistanı (Google Antigravity / Gemini) desteğiyle
+    geliştirilmiştir.
+-->
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#181a1f" />
+    <title>Karınca-Frekans</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css?v=6" />
+  </head>
+  <body>
+    <canvas id="waveCanvas" class="wave-bg" aria-hidden="true"></canvas>
+
+    <!-- Üst Gezinme Çubuğu -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-group">
+          <div class="brand">
+            <!-- Minimalist ince çizgili vektörel karınca ikonu -->
+            <svg class="brand-ant" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+              <circle cx="9" cy="12" r="3.4" stroke="currentColor" stroke-width="1.4" />
+              <ellipse cx="17" cy="12" rx="2.6" ry="2.1" stroke="currentColor" stroke-width="1.4" />
+              <ellipse cx="25.5" cy="12" rx="4.5" ry="3.3" stroke="currentColor" stroke-width="1.4" />
+              <path d="M6 10.2L3 7M6 13.8L3 17" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+              <path d="M15.5 10L13 5.5M17 9.9L17.5 5M18.5 10.1L22 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+              <path d="M15.5 14L13 18.5M17 14.1L17.5 19M18.5 13.9L22 18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+              <circle cx="33" cy="12" r="1.6" fill="#e85a2a" />
+            </svg>
+            <span class="brand-title">KARINCA-FREKANS<span class="accent-dot">.</span></span>
+          </div>
+          <button class="sources-btn" id="btnSources" type="button">KAYNAKLAR</button>
+        </div>
+
+        <nav class="tabs tabs-3" role="tablist" aria-label="Bölümler">
+          <button class="tab active" role="tab" data-tab="audio" aria-selected="true">SES VE MATRİS</button>
+          <button class="tab" role="tab" data-tab="seal" aria-selected="false">ŞİFRELEME</button>
+          <button class="tab" role="tab" data-tab="decode" aria-selected="false">QR ÇÖZ</button>
+        </nav>
+
+        <div class="active-freq-pill" id="activeFreqPill">
+          <span class="pill-dot"></span>
+          <span id="pillNote">Do5</span>
+          <strong id="pillHz">523.25 Hz</strong>
+          <span class="pill-prime" id="pillPrime">Asal</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <!-- ==================== 1. SES VE 10x10 MATRİS ==================== -->
+      <section class="panel active" id="tab-audio" role="tabpanel">
+        <div class="grid-two">
+          <!-- Sol: Koyu Minimal Ses Paneli -->
+          <div class="col-stack">
+            <div class="dark-panel">
+              <div class="panel-top">
+                <span class="eyebrow" id="fusionBadge">SES ÖLÇÜMÜ</span>
+                <span class="mono-tag" id="dialPrimeBadge">523 · ASAL</span>
+              </div>
+
+              <svg class="pitch-svg" viewBox="0 0 280 164" role="img" aria-label="Frekans göstergesi">
+                <path
+                  d="M 42 122 A 104 104 0 0 1 238 122"
+                  fill="none"
+                  stroke="#363636"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <!-- Ölçek noktaları -->
+                <circle cx="64" cy="74" r="2" fill="#555555" />
+                <circle cx="98" cy="50" r="2" fill="#555555" />
+                <circle cx="140" cy="42" r="3.5" fill="#e85a2a" />
+                <circle cx="182" cy="50" r="2" fill="#555555" />
+                <circle cx="216" cy="74" r="2" fill="#555555" />
+
+                <text x="38" y="142" fill="#888888" font-size="9.5" letter-spacing="1.5">PES</text>
+                <text x="224" y="142" fill="#888888" font-size="9.5" letter-spacing="1.5">TİZ</text>
+
+                <g id="needleGroup" class="needle" transform="rotate(0 140 146)">
+                  <line id="needleLine" x1="140" y1="146" x2="140" y2="50" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+                </g>
+                <circle id="needleHub" cx="140" cy="146" r="4.5" fill="#e85a2a" />
+              </svg>
+
+              <p class="note-display" id="dialNote">Do5</p>
+              <p class="hz-display" id="dialHz">523.25 Hz</p>
+              <p class="cents-display" id="dialCents">MIDI 72 · 0.0 sent</p>
+
+              <div class="live-wave-box" id="liveWaveBox" aria-label="Canlı ses dalgası">
+                <canvas id="liveWaveCanvas"></canvas>
+              </div>
+
+              <div class="level-wrap" aria-label="Ses seviyesi">
+                <div class="level-bar" id="levelBar"></div>
+              </div>
+
+              <div class="dark-controls">
+                <div class="btn-row">
+                  <button class="btn btn-outline-light" id="btnBrowserMic" type="button">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                      <rect x="9" y="3" width="6" height="11" rx="3" />
+                      <path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6" stroke-linecap="round" />
+                    </svg>
+                    <span>MİKROFON</span>
+                  </button>
+                  <button class="btn btn-outline-light" id="btnPyMic" type="button">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                      <path d="M4 12h3l2-5 4 10 3-7 2 2h2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>SİSTEM SESİ</span>
+                  </button>
+                  <label class="btn btn-outline-light" for="wavInput">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                      <path d="M12 16V5M8 9l4-4 4 4M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>WAV YÜKLE</span>
+                  </label>
+                  <input type="file" id="wavInput" accept=".wav,.flac,.ogg,audio/*" hidden />
+                </div>
+
+                <div class="synth-bar">
+                  <span class="eyebrow">ÖRNEK NOTALAR</span>
+                  <div class="chip-row">
+                    <button class="chip chip-dark" type="button" data-hz="220">La3</button>
+                    <button class="chip chip-dark" type="button" data-hz="261.6256">Do4</button>
+                    <button class="chip chip-dark" type="button" data-hz="329.6276">Mi4</button>
+                    <button class="chip chip-dark" type="button" data-hz="440">La4</button>
+                    <button class="chip chip-dark" type="button" data-hz="523.2511">Do5</button>
+                    <button class="chip chip-dark" type="button" data-hz="659.2551">Mi5</button>
+                  </div>
+                </div>
+
+                <div class="metric-inline">
+                  <span>Zaman: <strong id="yinVal">523.25 Hz</strong> <small id="yinConf"></small></span>
+                  <span>Frekans: <strong id="hpsVal">523.25 Hz</strong> <small id="hpsConf"></small></span>
+                  <span>Fark: <strong id="agreeVal">0.0 sent</strong> <small id="octaveNote"></small></span>
+                </div>
+
+                <p class="status-msg dark-status" id="audioStatus">
+                  Mikrofonla ses ölçün veya matristen bir nota seçin.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sağ: 10x10 Siyah-Beyaz Matris ve Hızlı Şifreleme -->
+          <div class="light-panel">
+            <div class="card-head">
+              <div>
+                <span class="eyebrow">FREKANS TABLOSU</span>
+                <h2>10×10 ASAL MATRİS</h2>
+                <p class="muted">Asal frekanslar beyaz, diğerleri siyah renkle gösterilir.</p>
+              </div>
+              <div class="btn-row compact">
+                <a class="btn btn-outline" id="dlMatrixPng" href="/api/matrix/freq/png?mode=midi100" download>PNG</a>
+                <a class="btn btn-ghost" id="dlMatrixSvg" href="/api/matrix/freq/svg?mode=midi100" download>SVG</a>
+                <a class="btn btn-ghost" id="dlMatrixCsv" href="/api/matrix/freq/csv?mode=midi100" download>CSV</a>
+              </div>
+            </div>
+
+            <div class="mode-bar">
+              <div class="btn-row compact">
+                <button class="chip active-chip" id="modeMidi100" type="button">100 NOTA</button>
+                <button class="chip" id="modeHarmonics" type="button">10×10 HARMONİK</button>
+              </div>
+              <label class="multi-toggle">
+                <input type="checkbox" id="multiSelectToggle" />
+                <span>Çoklu seçim</span>
+              </label>
+            </div>
+
+            <div class="matrix-stats" id="freqMatrixStats">Yükleniyor...</div>
+            <div class="freq-grid" id="freqGrid" aria-label="10x10 Frekans Matrisi"></div>
+
+            <div class="selected-cell-box" id="selectedCellBox">
+              <span class="selected-line">Seçili: <code id="selectedRepr">523.25 Hz</code></span>
+              <button class="btn btn-ghost" id="btnClearMulti" type="button" hidden>TEMİZLE</button>
+            </div>
+
+            <div class="quick-seal-box">
+              <label class="field-label" for="quickWordInput">ŞİFRELENECEK METİN</label>
+              <div class="inline-input">
+                <input
+                  type="text"
+                  id="quickWordInput"
+                  value=""
+                  placeholder="Kelime veya mesaj yazın..."
+                  maxlength="200"
+                />
+                <button class="btn btn-solid" id="btnQuickSealWord" type="button">
+                  QR OLUŞTUR
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 2. ŞİFRELEME VE KARINCA YOLU ==================== -->
+      <section class="panel" id="tab-seal" role="tabpanel">
+        <div class="grid-two">
+          <!-- Sol: Form + QR Çıktısı -->
+          <div class="col-stack">
+            <div class="light-panel">
+              <span class="eyebrow">GÖNDERİCİ</span>
+              <h2>QR ŞİFRELEME</h2>
+
+              <div class="form-group">
+                <label class="field-label" for="sealMessage">METİN</label>
+                <input type="text" id="sealMessage" value="" placeholder="Kelime veya mesaj yazın..." maxlength="200" />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label class="field-label" for="sealKeyword">ANAHTAR KELİME</label>
+                  <input type="text" id="sealKeyword" value="KRİPTOKARINCA" maxlength="64" />
+                </div>
+                <div class="form-group">
+                  <label class="field-label" for="sealHz">FREKANS</label>
+                  <input type="number" id="sealHz" value="523.25" step="0.01" min="15" max="9999" />
+                </div>
+              </div>
+
+              <label class="checkbox-simple">
+                <input type="checkbox" id="bindMidiLock" />
+                <span>QR açılırken aynı nota frekansını zorunlu tut</span>
+              </label>
+
+              <div class="multi-freq-info" id="sealMultiInfo" hidden></div>
+
+              <button class="btn btn-solid full" id="btnSealQR" type="button">
+                ŞİFRELE VE QR OLUŞTUR
+              </button>
+              <p class="status-msg" id="sealStatus"></p>
+            </div>
+
+            <!-- QR Kartı -->
+            <div class="dark-panel" id="qrResultCard" hidden>
+              <div class="panel-top">
+                <span class="eyebrow">KARŞI TARAFA GÖNDERİLECEK KOD</span>
+                <span class="mono-tag" id="qrLockBadge">ANAHTAR KİLİDİ</span>
+              </div>
+
+              <div class="qr-stamp-wrap">
+                <div class="qr-stamp">
+                  <img id="qrImg" alt="Şifreli QR Kod" />
+                </div>
+                <div class="qr-meta">
+                  <div>
+                    <span class="eyebrow">ŞİFRELİ METİN</span>
+                    <code class="cipher-out" id="outCipherText"></code>
+                  </div>
+                  <div>
+                    <span class="eyebrow">FREKANS</span>
+                    <strong class="light-text" id="outFreqSummary"></strong>
+                  </div>
+                  <div class="btn-row compact">
+                    <button class="btn btn-outline-light" id="btnDownloadQRPng" type="button">QR PNG</button>
+                    <button class="btn btn-outline-light" id="btnDownloadQRSvg" type="button">SVG</button>
+                    <button class="btn btn-outline-light" id="btnCopyEnvelope" type="button">KOPYALA</button>
+                  </div>
+                </div>
+              </div>
+
+              <details class="raw-details">
+                <summary>Şifreli metni göster</summary>
+                <div class="raw-hash">Kod: <span id="outPathHash"></span></div>
+                <textarea id="outEnvelope" rows="2" readonly></textarea>
+              </details>
+            </div>
+          </div>
+
+          <!-- Sağ: 6x8 Karınca Matrisi ve Hesap Tablosu -->
+          <div class="col-stack">
+            <div class="light-panel">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">GÖRSEL ROTA</span>
+                  <h2>6×8 KARINCA YOLU</h2>
+                  <p class="muted">Harflerin matris üzerindeki şifreleme sırası ve izi.</p>
+                </div>
+                <div class="btn-row compact">
+                  <button class="btn btn-outline" id="btnReplayAnt" type="button">CANLANDIR</button>
+                  <button class="btn btn-ghost" id="btnDownloadTrailPng" type="button">MATRİS PNG</button>
+                  <button class="btn btn-ghost" id="btnDownloadSecretPng" type="button">İZ PNG</button>
+                </div>
+              </div>
+
+              <div class="ant-stage">
+                <div class="ant-grid" id="antGrid"></div>
+                <svg class="ant-overlay" id="antOverlay" viewBox="0 0 800 600" preserveAspectRatio="none"></svg>
+              </div>
+
+              <div class="aco-bar" id="acoBar"></div>
+            </div>
+
+            <div class="light-panel">
+              <span class="eyebrow">MATEMATİKSEL ADIMLAR</span>
+              <h3>KAYDIRMA TABLOSU</h3>
+              <div class="table-wrap">
+                <table class="math-table">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Harf</th>
+                      <th>Konum</th>
+                      <th>Anahtar</th>
+                      <th>Kayma</th>
+                      <th>Frekans</th>
+                      <th>Satır</th>
+                      <th>Sütun</th>
+                      <th>Sonuç</th>
+                    </tr>
+                  </thead>
+                  <tbody id="mathStepsBody">
+                    <tr>
+                      <td colspan="9" class="muted center">Henüz şifreleme yapılmadı.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 3. QR ÇÖZ ==================== -->
+      <section class="panel" id="tab-decode" role="tabpanel">
+        <div class="grid-two">
+          <div class="light-panel">
+            <span class="eyebrow">ALICI</span>
+            <h2>QR ÇÖZÜMLEME</h2>
+            <p class="muted">Gönderilen QR görselini yükleyin veya şifreli kodu yapıştırın.</p>
+
+            <div class="form-group" style="margin-top: 18px">
+              <label class="field-label" for="decKeyword">ANAHTAR KELİME</label>
+              <input type="text" id="decKeyword" value="KRİPTOKARINCA" />
+            </div>
+
+            <div class="form-group">
+              <label class="field-label" for="decFreqLock">NOTA FREKANSI</label>
+              <div class="inline-input">
+                <input type="number" id="decFreqLock" placeholder="Kilitli QR ise girin" step="0.01" />
+                <button class="btn btn-ghost" id="btnPullDetectedFreq" type="button">AKTİF FREKANS</button>
+              </div>
+            </div>
+
+            <div class="upload-row qr-input-actions">
+              <button class="file-box camera-box" id="btnScanCamera" type="button">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2" stroke-linecap="round" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+                <span>KAMERA İLE OKUT</span>
+              </button>
+              <label class="file-box" for="qrImageInput">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="3" y="3" width="7" height="7" />
+                  <rect x="14" y="3" width="7" height="7" />
+                  <rect x="3" y="14" width="7" height="7" />
+                  <path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 19h2" />
+                </svg>
+                <span>QR GÖRSELİ YÜKLE</span>
+              </label>
+              <input type="file" id="qrImageInput" accept="image/png,image/jpeg,image/webp" hidden />
+            </div>
+
+            <div class="camera-scanner" id="cameraScanner" hidden>
+              <div class="camera-viewport">
+                <video id="cameraVideo" playsinline autoplay muted></video>
+                <div class="camera-reticle" aria-hidden="true"></div>
+              </div>
+              <div class="camera-bar">
+                <span class="camera-hint" id="cameraHint">QR kodu karenin içine hizalayın.</span>
+                <button class="btn btn-outline-light" id="btnStopCamera" type="button">KAPAT</button>
+              </div>
+            </div>
+
+            <div class="divider">VEYA ŞİFRELİ METİN</div>
+            <div class="form-group">
+              <textarea id="decEnvelope" rows="3" placeholder="KF1...."></textarea>
+            </div>
+
+            <div class="btn-row">
+              <button class="btn btn-solid" id="btnOpenEnvelope" type="button">ÇÖZ</button>
+              <button class="btn btn-outline" id="btnLoadLastQR" type="button">SON QR'I DOLDUR</button>
+            </div>
+            <p class="status-msg" id="decodeStatus"></p>
+          </div>
+
+          <div class="dark-panel" id="decodedResultCard">
+            <span class="eyebrow">ÇÖZÜLEN İÇERİK</span>
+            <h2 class="light-heading">MESAJ</h2>
+
+            <div id="decodedEmpty" class="dark-muted">
+              QR kod çözüldüğünde mesaj ve frekans bilgisi burada gösterilir.
+            </div>
+
+            <div id="decodedContent" hidden>
+              <div class="decoded-hero">
+                <span class="accent-dot-block"></span>
+                <p class="decoded-message" id="decOutMessage"></p>
+              </div>
+
+              <div class="stat-grid">
+                <div class="stat-item">
+                  <span class="eyebrow">FREKANS</span>
+                  <strong id="decOutHz"></strong>
+                  <small id="decOutNote"></small>
+                </div>
+                <div class="stat-item">
+                  <span class="eyebrow">MATRİS RENGİ</span>
+                  <strong id="decOutPrime"></strong>
+                  <small id="decOutMidi"></small>
+                </div>
+                <div class="stat-item">
+                  <span class="eyebrow">DOĞRULAMA</span>
+                  <strong id="decOutIntegrity"></strong>
+                  <small id="decOutHash"></small>
+                </div>
+              </div>
+
+              <details class="raw-details" style="margin-top: 18px">
+                <summary>Çözümleme adımlarını göster</summary>
+                <div class="table-wrap dark-table-wrap">
+                  <table class="math-table dark-table">
+                    <thead>
+                      <tr>
+                        <th>#</th>
+                        <th>Şifreli</th>
+                        <th>Konum</th>
+                        <th>Satır</th>
+                        <th>Sütun</th>
+                        <th>Harf</th>
+                      </tr>
+                    </thead>
+                    <tbody id="decStepsBody"></tbody>
+                  </table>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <span>KARINCA-FREKANS<span class="accent-dot">.</span></span>
+      <div class="footer-actions">
+        <button class="dev-hold-btn" id="btnDevWave" type="button" aria-label="Geliştirici dalga testi" tabindex="-1"></button>
+        <button class="footer-btn" id="btnAbout" type="button">HAKKIMIZDA</button>
+      </div>
+    </footer>
+
+    <!-- Hakkımızda Penceresi -->
+    <div class="modal-backdrop" id="aboutModal" hidden role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+      <div class="modal-card">
+        <div class="modal-head">
+          <div>
+            <span class="eyebrow">PROJE EKİBİ</span>
+            <h2 id="aboutTitle">HAKKIMIZDA</h2>
+          </div>
+          <button class="btn btn-ghost" id="btnCloseAbout" type="button">KAPAT</button>
+        </div>
+
+        <ul class="team-list">
+          <li>Kuzey Erdikmen</li>
+          <li>Uras Bilgen</li>
+          <li>Yiğit Demirtaş</li>
+        </ul>
+
+        <div class="about-note">
+          <span class="eyebrow">YAPAY ZEKA DESTEĞİ</span>
+          <p>
+            Bu uygulama geliştirilirken yapay zeka asistanından (Google Antigravity / Gemini)
+            kodlama ve arayüz desteği alınmıştır. Projenin kurgusu, matematiksel modeli ve
+            testleri ekip tarafından yürütülmüştür.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kaynaklar ve Destek Penceresi -->
+    <div class="modal-backdrop" id="sourcesModal" hidden role="dialog" aria-modal="true" aria-labelledby="sourcesTitle">
+      <div class="modal-card">
+        <div class="modal-head">
+          <div>
+            <span class="eyebrow">ŞEFFAFLIK</span>
+            <h2 id="sourcesTitle">KAYNAKLAR VE DESTEK</h2>
+          </div>
+          <button class="btn btn-ghost" id="btnCloseSources" type="button">KAPAT</button>
+        </div>
+
+        <p class="sources-copy">
+          Bu uygulama geliştirilirken yapay zeka asistanından (Google Antigravity / Gemini)
+          kodlama ve arayüz desteği alınmıştır. Matematiksel modelleme ve testler proje
+          ekibine aittir.
+        </p>
+
+        <span class="eyebrow" style="margin-top: 16px; display: block">KULLANILAN KÜTÜPHANELER</span>
+        <ul class="lib-list sources-lib-list" id="libList"></ul>
+      </div>
+    </div>
+
+    <script src="/static/app.js?v=5"></script>
+  </body>
+</html>

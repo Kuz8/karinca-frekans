@@ -1,0 +1,405 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="764" viewBox="0 0 708 764">
+  <rect width="100%" height="100%" fill="#10141b"/>
+  <text x="24" y="28" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="14.5" font-weight="700">10x10 Nota Frekansları Asal Matrisi (MIDI 12–111 | Asal: Beyaz [20], Asal Değil: Siyah [80])</text>
+  <text x="24" y="46" fill="#c5ccd6" font-family="Consolas, monospace" font-size="11">A4=440.0 Hz | Desen İzi: d8fb5f476af01a11</text>
+  <rect x="24" y="66" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="55.0" y="89" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do0</text>
+  <text x="55.0" y="106" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">16 Hz</text>
+  <text x="55.0" y="120" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M12</text>
+  <rect x="90" y="66" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="121.0" y="89" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do#0</text>
+  <text x="121.0" y="106" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">17 Hz</text>
+  <text x="121.0" y="120" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="156" y="66" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="187.0" y="89" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re0</text>
+  <text x="187.0" y="106" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">18 Hz</text>
+  <text x="187.0" y="120" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M14</text>
+  <rect x="222" y="66" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="253.0" y="89" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re#0</text>
+  <text x="253.0" y="106" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">19 Hz</text>
+  <text x="253.0" y="120" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="288" y="66" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="319.0" y="89" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Mi0</text>
+  <text x="319.0" y="106" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">20 Hz</text>
+  <text x="319.0" y="120" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M16</text>
+  <rect x="354" y="66" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="89" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa0</text>
+  <text x="385.0" y="106" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">21 Hz</text>
+  <text x="385.0" y="120" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M17</text>
+  <rect x="420" y="66" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="451.0" y="89" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa#0</text>
+  <text x="451.0" y="106" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">23 Hz</text>
+  <text x="451.0" y="120" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="486" y="66" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="517.0" y="89" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol0</text>
+  <text x="517.0" y="106" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">24 Hz</text>
+  <text x="517.0" y="120" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M19</text>
+  <rect x="552" y="66" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="89" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol#0</text>
+  <text x="583.0" y="106" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">25 Hz</text>
+  <text x="583.0" y="120" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M20</text>
+  <rect x="618" y="66" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="649.0" y="89" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La0</text>
+  <text x="649.0" y="106" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">27 Hz</text>
+  <text x="649.0" y="120" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M21</text>
+  <rect x="24" y="132" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="55.0" y="155" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La#0</text>
+  <text x="55.0" y="172" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">29 Hz</text>
+  <text x="55.0" y="186" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="90" y="132" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="121.0" y="155" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Si0</text>
+  <text x="121.0" y="172" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">30 Hz</text>
+  <text x="121.0" y="186" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M23</text>
+  <rect x="156" y="132" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="187.0" y="155" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do1</text>
+  <text x="187.0" y="172" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">32 Hz</text>
+  <text x="187.0" y="186" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M24</text>
+  <rect x="222" y="132" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="253.0" y="155" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do#1</text>
+  <text x="253.0" y="172" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">34 Hz</text>
+  <text x="253.0" y="186" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M25</text>
+  <rect x="288" y="132" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="319.0" y="155" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re1</text>
+  <text x="319.0" y="172" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">36 Hz</text>
+  <text x="319.0" y="186" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M26</text>
+  <rect x="354" y="132" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="155" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re#1</text>
+  <text x="385.0" y="172" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">38 Hz</text>
+  <text x="385.0" y="186" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M27</text>
+  <rect x="420" y="132" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="451.0" y="155" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Mi1</text>
+  <text x="451.0" y="172" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">41 Hz</text>
+  <text x="451.0" y="186" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="486" y="132" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="517.0" y="155" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa1</text>
+  <text x="517.0" y="172" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">43 Hz</text>
+  <text x="517.0" y="186" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="552" y="132" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="155" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa#1</text>
+  <text x="583.0" y="172" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">46 Hz</text>
+  <text x="583.0" y="186" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M30</text>
+  <rect x="618" y="132" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="649.0" y="155" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol1</text>
+  <text x="649.0" y="172" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">48 Hz</text>
+  <text x="649.0" y="186" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M31</text>
+  <rect x="24" y="198" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="55.0" y="221" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol#1</text>
+  <text x="55.0" y="238" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">51 Hz</text>
+  <text x="55.0" y="252" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M32</text>
+  <rect x="90" y="198" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="121.0" y="221" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La1</text>
+  <text x="121.0" y="238" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">55 Hz</text>
+  <text x="121.0" y="252" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M33</text>
+  <rect x="156" y="198" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="187.0" y="221" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La#1</text>
+  <text x="187.0" y="238" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">58 Hz</text>
+  <text x="187.0" y="252" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M34</text>
+  <rect x="222" y="198" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="253.0" y="221" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Si1</text>
+  <text x="253.0" y="238" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">61 Hz</text>
+  <text x="253.0" y="252" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="288" y="198" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="319.0" y="221" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do2</text>
+  <text x="319.0" y="238" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">65 Hz</text>
+  <text x="319.0" y="252" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M36</text>
+  <rect x="354" y="198" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="221" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do#2</text>
+  <text x="385.0" y="238" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">69 Hz</text>
+  <text x="385.0" y="252" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M37</text>
+  <rect x="420" y="198" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="451.0" y="221" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re2</text>
+  <text x="451.0" y="238" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">73 Hz</text>
+  <text x="451.0" y="252" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="486" y="198" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="517.0" y="221" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re#2</text>
+  <text x="517.0" y="238" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">77 Hz</text>
+  <text x="517.0" y="252" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M39</text>
+  <rect x="552" y="198" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="221" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Mi2</text>
+  <text x="583.0" y="238" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">82 Hz</text>
+  <text x="583.0" y="252" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M40</text>
+  <rect x="618" y="198" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="649.0" y="221" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa2</text>
+  <text x="649.0" y="238" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">87 Hz</text>
+  <text x="649.0" y="252" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M41</text>
+  <rect x="24" y="264" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="55.0" y="287" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa#2</text>
+  <text x="55.0" y="304" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">92 Hz</text>
+  <text x="55.0" y="318" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M42</text>
+  <rect x="90" y="264" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="121.0" y="287" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol2</text>
+  <text x="121.0" y="304" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">97 Hz</text>
+  <text x="121.0" y="318" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="156" y="264" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="187.0" y="287" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol#2</text>
+  <text x="187.0" y="304" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">103 Hz</text>
+  <text x="187.0" y="318" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="222" y="264" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="253.0" y="287" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La2</text>
+  <text x="253.0" y="304" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">110 Hz</text>
+  <text x="253.0" y="318" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M45</text>
+  <rect x="288" y="264" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="319.0" y="287" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La#2</text>
+  <text x="319.0" y="304" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">116 Hz</text>
+  <text x="319.0" y="318" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M46</text>
+  <rect x="354" y="264" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="287" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Si2</text>
+  <text x="385.0" y="304" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">123 Hz</text>
+  <text x="385.0" y="318" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M47</text>
+  <rect x="420" y="264" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="451.0" y="287" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do3</text>
+  <text x="451.0" y="304" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">130 Hz</text>
+  <text x="451.0" y="318" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M48</text>
+  <rect x="486" y="264" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="517.0" y="287" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do#3</text>
+  <text x="517.0" y="304" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">138 Hz</text>
+  <text x="517.0" y="318" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M49</text>
+  <rect x="552" y="264" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="287" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re3</text>
+  <text x="583.0" y="304" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">146 Hz</text>
+  <text x="583.0" y="318" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M50</text>
+  <rect x="618" y="264" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="649.0" y="287" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re#3</text>
+  <text x="649.0" y="304" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">155 Hz</text>
+  <text x="649.0" y="318" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M51</text>
+  <rect x="24" y="330" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="55.0" y="353" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Mi3</text>
+  <text x="55.0" y="370" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">164 Hz</text>
+  <text x="55.0" y="384" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M52</text>
+  <rect x="90" y="330" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="121.0" y="353" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa3</text>
+  <text x="121.0" y="370" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">174 Hz</text>
+  <text x="121.0" y="384" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M53</text>
+  <rect x="156" y="330" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="187.0" y="353" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa#3</text>
+  <text x="187.0" y="370" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">184 Hz</text>
+  <text x="187.0" y="384" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M54</text>
+  <rect x="222" y="330" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="253.0" y="353" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol3</text>
+  <text x="253.0" y="370" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">195 Hz</text>
+  <text x="253.0" y="384" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M55</text>
+  <rect x="288" y="330" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="319.0" y="353" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol#3</text>
+  <text x="319.0" y="370" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">207 Hz</text>
+  <text x="319.0" y="384" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M56</text>
+  <rect x="354" y="330" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="353" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La3</text>
+  <text x="385.0" y="370" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">220 Hz</text>
+  <text x="385.0" y="384" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M57</text>
+  <rect x="420" y="330" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="451.0" y="353" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La#3</text>
+  <text x="451.0" y="370" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">233 Hz</text>
+  <text x="451.0" y="384" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="486" y="330" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="517.0" y="353" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Si3</text>
+  <text x="517.0" y="370" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">246 Hz</text>
+  <text x="517.0" y="384" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M59</text>
+  <rect x="552" y="330" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="353" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do4</text>
+  <text x="583.0" y="370" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">261 Hz</text>
+  <text x="583.0" y="384" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M60</text>
+  <rect x="618" y="330" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="649.0" y="353" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do#4</text>
+  <text x="649.0" y="370" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">277 Hz</text>
+  <text x="649.0" y="384" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="24" y="396" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="55.0" y="419" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re4</text>
+  <text x="55.0" y="436" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">293 Hz</text>
+  <text x="55.0" y="450" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="90" y="396" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="121.0" y="419" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re#4</text>
+  <text x="121.0" y="436" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">311 Hz</text>
+  <text x="121.0" y="450" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="156" y="396" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="187.0" y="419" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Mi4</text>
+  <text x="187.0" y="436" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">329 Hz</text>
+  <text x="187.0" y="450" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M64</text>
+  <rect x="222" y="396" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="253.0" y="419" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa4</text>
+  <text x="253.0" y="436" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">349 Hz</text>
+  <text x="253.0" y="450" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="288" y="396" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="319.0" y="419" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa#4</text>
+  <text x="319.0" y="436" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">369 Hz</text>
+  <text x="319.0" y="450" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M66</text>
+  <rect x="354" y="396" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="419" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol4</text>
+  <text x="385.0" y="436" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">391 Hz</text>
+  <text x="385.0" y="450" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M67</text>
+  <rect x="420" y="396" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="451.0" y="419" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol#4</text>
+  <text x="451.0" y="436" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">415 Hz</text>
+  <text x="451.0" y="450" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M68</text>
+  <rect x="486" y="396" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="517.0" y="419" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La4</text>
+  <text x="517.0" y="436" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">440 Hz</text>
+  <text x="517.0" y="450" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M69</text>
+  <rect x="552" y="396" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="419" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La#4</text>
+  <text x="583.0" y="436" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">466 Hz</text>
+  <text x="583.0" y="450" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M70</text>
+  <rect x="618" y="396" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="649.0" y="419" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Si4</text>
+  <text x="649.0" y="436" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">493 Hz</text>
+  <text x="649.0" y="450" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M71</text>
+  <rect x="24" y="462" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="55.0" y="485" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do5</text>
+  <text x="55.0" y="502" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">523 Hz</text>
+  <text x="55.0" y="516" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="90" y="462" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="121.0" y="485" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do#5</text>
+  <text x="121.0" y="502" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">554 Hz</text>
+  <text x="121.0" y="516" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M73</text>
+  <rect x="156" y="462" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="187.0" y="485" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re5</text>
+  <text x="187.0" y="502" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">587 Hz</text>
+  <text x="187.0" y="516" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="222" y="462" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="253.0" y="485" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re#5</text>
+  <text x="253.0" y="502" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">622 Hz</text>
+  <text x="253.0" y="516" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M75</text>
+  <rect x="288" y="462" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="319.0" y="485" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Mi5</text>
+  <text x="319.0" y="502" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">659 Hz</text>
+  <text x="319.0" y="516" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="354" y="462" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="485" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa5</text>
+  <text x="385.0" y="502" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">698 Hz</text>
+  <text x="385.0" y="516" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M77</text>
+  <rect x="420" y="462" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="451.0" y="485" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa#5</text>
+  <text x="451.0" y="502" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">739 Hz</text>
+  <text x="451.0" y="516" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="486" y="462" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="517.0" y="485" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol5</text>
+  <text x="517.0" y="502" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">783 Hz</text>
+  <text x="517.0" y="516" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M79</text>
+  <rect x="552" y="462" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="485" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol#5</text>
+  <text x="583.0" y="502" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">830 Hz</text>
+  <text x="583.0" y="516" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M80</text>
+  <rect x="618" y="462" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="649.0" y="485" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La5</text>
+  <text x="649.0" y="502" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">880 Hz</text>
+  <text x="649.0" y="516" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M81</text>
+  <rect x="24" y="528" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="55.0" y="551" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La#5</text>
+  <text x="55.0" y="568" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">932 Hz</text>
+  <text x="55.0" y="582" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M82</text>
+  <rect x="90" y="528" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="121.0" y="551" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Si5</text>
+  <text x="121.0" y="568" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">987 Hz</text>
+  <text x="121.0" y="582" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M83</text>
+  <rect x="156" y="528" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="187.0" y="551" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do6</text>
+  <text x="187.0" y="568" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1046 Hz</text>
+  <text x="187.0" y="582" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M84</text>
+  <rect x="222" y="528" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="253.0" y="551" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do#6</text>
+  <text x="253.0" y="568" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1108 Hz</text>
+  <text x="253.0" y="582" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M85</text>
+  <rect x="288" y="528" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="319.0" y="551" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re6</text>
+  <text x="319.0" y="568" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1174 Hz</text>
+  <text x="319.0" y="582" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M86</text>
+  <rect x="354" y="528" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="551" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re#6</text>
+  <text x="385.0" y="568" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1244 Hz</text>
+  <text x="385.0" y="582" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M87</text>
+  <rect x="420" y="528" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="451.0" y="551" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Mi6</text>
+  <text x="451.0" y="568" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1318 Hz</text>
+  <text x="451.0" y="582" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M88</text>
+  <rect x="486" y="528" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="517.0" y="551" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa6</text>
+  <text x="517.0" y="568" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1396 Hz</text>
+  <text x="517.0" y="582" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M89</text>
+  <rect x="552" y="528" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="551" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa#6</text>
+  <text x="583.0" y="568" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1479 Hz</text>
+  <text x="583.0" y="582" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M90</text>
+  <rect x="618" y="528" width="62" height="62" rx="5" fill="#ffffff" stroke="#c4893a" stroke-width="1.3"/>
+  <text x="649.0" y="551" text-anchor="middle" fill="#08090c" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol6</text>
+  <text x="649.0" y="568" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="10">1567 Hz</text>
+  <text x="649.0" y="582" text-anchor="middle" fill="#3b3b3b" font-family="Consolas, monospace" font-size="8.5">ASAL</text>
+  <rect x="24" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="55.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol#6</text>
+  <text x="55.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1661 Hz</text>
+  <text x="55.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M92</text>
+  <rect x="90" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="121.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La6</text>
+  <text x="121.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1760 Hz</text>
+  <text x="121.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M93</text>
+  <rect x="156" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="187.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La#6</text>
+  <text x="187.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1864 Hz</text>
+  <text x="187.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M94</text>
+  <rect x="222" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="253.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Si6</text>
+  <text x="253.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">1975 Hz</text>
+  <text x="253.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M95</text>
+  <rect x="288" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="319.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do7</text>
+  <text x="319.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">2093 Hz</text>
+  <text x="319.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M96</text>
+  <rect x="354" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do#7</text>
+  <text x="385.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">2217 Hz</text>
+  <text x="385.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M97</text>
+  <rect x="420" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="451.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re7</text>
+  <text x="451.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">2349 Hz</text>
+  <text x="451.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M98</text>
+  <rect x="486" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="517.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re#7</text>
+  <text x="517.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">2489 Hz</text>
+  <text x="517.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M99</text>
+  <rect x="552" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Mi7</text>
+  <text x="583.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">2637 Hz</text>
+  <text x="583.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M100</text>
+  <rect x="618" y="594" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="649.0" y="617" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa7</text>
+  <text x="649.0" y="634" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">2793 Hz</text>
+  <text x="649.0" y="648" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M101</text>
+  <rect x="24" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="55.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Fa#7</text>
+  <text x="55.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">2959 Hz</text>
+  <text x="55.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M102</text>
+  <rect x="90" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="121.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol7</text>
+  <text x="121.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">3135 Hz</text>
+  <text x="121.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M103</text>
+  <rect x="156" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="187.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Sol#7</text>
+  <text x="187.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">3322 Hz</text>
+  <text x="187.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M104</text>
+  <rect x="222" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="253.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La7</text>
+  <text x="253.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">3520 Hz</text>
+  <text x="253.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M105</text>
+  <rect x="288" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="319.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">La#7</text>
+  <text x="319.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">3729 Hz</text>
+  <text x="319.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M106</text>
+  <rect x="354" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="385.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Si7</text>
+  <text x="385.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">3951 Hz</text>
+  <text x="385.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M107</text>
+  <rect x="420" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="451.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do8</text>
+  <text x="451.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">4186 Hz</text>
+  <text x="451.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M108</text>
+  <rect x="486" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="517.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Do#8</text>
+  <text x="517.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">4434 Hz</text>
+  <text x="517.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M109</text>
+  <rect x="552" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="583.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re8</text>
+  <text x="583.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">4698 Hz</text>
+  <text x="583.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M110</text>
+  <rect x="618" y="660" width="62" height="62" rx="5" fill="#08090c" stroke="#3a4252" stroke-width="1.3"/>
+  <text x="649.0" y="683" text-anchor="middle" fill="#f2f4f8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Re#8</text>
+  <text x="649.0" y="700" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="10">4978 Hz</text>
+  <text x="649.0" y="714" text-anchor="middle" fill="#a0aab8" font-family="Consolas, monospace" font-size="8.5">M111</text>
+</svg>

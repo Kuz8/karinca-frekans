@@ -1,0 +1,10 @@
+.git
+.venv
+.pytest_cache
+__pycache__
+*.pyc
+*.egg-info
+ornek_cikti
+tests
+BASLAT.bat
+run.py

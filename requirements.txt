@@ -1,0 +1,14 @@
+# Bulut sunucu (Render / Hugging Face Spaces / Docker) bağımlılıkları.
+# Not: sounddevice yalnızca yerel bilgisayarın fiziksel mikrofonu içindir;
+# web sürümünde tarayıcı mikrofonu, WAV yükleme ve sentetik nota kullanılır.
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+cryptography>=43.0
+qrcode[pil]>=7.4
+pillow>=10.0
+matplotlib>=3.8
+fastapi>=0.115
+uvicorn>=0.32
+python-multipart>=0.0.9
+opencv-python-headless>=4.9

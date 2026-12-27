@@ -1,0 +1,12 @@
+# Render.com Blueprint — Tek tıkla canlı web linki
+services:
+  - type: web
+    name: karinca-frekans
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn karinca_frekans.server:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
