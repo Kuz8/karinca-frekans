@@ -1,0 +1,6 @@
+sapma_sent,snr_db,deneme,kilit_acma_orani_pct,beklenen_davranis
+0,10,25,100.0,Doğru kabul (aynı nota)
+10,10,25,100.0,Doğru kabul (aynı nota)
+25,10,25,100.0,Doğru kabul (aynı nota)
+40,10,25,100.0,Doğru kabul (aynı nota)
+60,10,25,0.0,Doğru ret (komşu nota)

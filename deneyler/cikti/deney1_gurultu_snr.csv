@@ -1,0 +1,16 @@
+snr_db,yontem,toplam_deneme,algilama_orani_pct,dogru_nota_pct,oktav_hatasi_pct,medyan_hata_sent
+Temiz,YIN,35,100.0,100.0,0.0,0.22
+Temiz,HPS-FFT,35,100.0,100.0,0.0,0.0
+Temiz,Hibrit,35,100.0,100.0,0.0,0.11
+20 dB,YIN,35,100.0,100.0,0.0,0.68
+20 dB,HPS-FFT,35,100.0,100.0,0.0,0.01
+20 dB,Hibrit,35,100.0,100.0,0.0,0.34
+10 dB,YIN,35,100.0,100.0,0.0,4.02
+10 dB,HPS-FFT,35,100.0,100.0,0.0,0.04
+10 dB,Hibrit,35,100.0,100.0,0.0,2.13
+5 dB,YIN,35,100.0,14.3,22.9,1897.94
+5 dB,HPS-FFT,35,100.0,100.0,0.0,0.05
+5 dB,Hibrit,35,100.0,100.0,0.0,0.07
+0 dB,YIN,35,100.0,14.3,17.1,1508.62
+0 dB,HPS-FFT,35,100.0,100.0,0.0,0.1
+0 dB,Hibrit,35,100.0,100.0,0.0,0.12

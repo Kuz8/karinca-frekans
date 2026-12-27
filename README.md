@@ -1,29 +1,34 @@
-# Karınca-Frekans — TÜBİTAK Matematik & Kriptoloji Projesi
+# Karınca-Frekans — TÜBİTAK 2204-A Deneysel Ses Analizi & Kriptografi Karşılaştırma Projesi
 
 > **Destek ve Kaynak Beyanı (TÜBİTAK Şeffaflık Bildirimi):**  
 > Bu yazılım projesi, **yapay zeka asistanı (Google Antigravity / Gemini)** desteğinden yararlanılarak geliştirilmiştir. Her bir kaynak kod dosyasının üst bölümünde destek beyanı açıkça yer almaktadır. Ayrıntılı beyan ve kaynakça için [KAYNAKCA_VE_YZ_BEYANI.md](KAYNAKCA_VE_YZ_BEYANI.md) dosyasına bakınız.
 
-## Proje Özeti
+## Araştırma Odağı (Bilimsel Çerçeve)
 
-Bu proje, iki güçlü matematiksel yaklaşımı tek bir **saf Python** sisteminde birleştirir:
+Bu proje **"yeni ve kırılmaz bir şifreleme algoritması"** iddiasında bulunmaz. Bunun yerine iki ölçülebilir soruyu deneysel olarak inceler:
+
+1. **Gürültü (SNR) altında ses frekansı (perde) algılama:** Zaman uzayı (`YIN`) ve frekans uzayı (`HPS-FFT`) yöntemleri ile sent uzayında birleştirme (hibrit) stratejisi farklı gürültü ve akort sapması koşullarında ne kadar kararlıdır?
+2. **Klasik vs. modern kriptografi sınırları:** Biyo-esinlenmeli klasik ikame (`6×8 Karınca Matrisi`) ve düşük entropili akustik nota bilgisi (`~100 MIDI notası ≈ 6,64 bit`), modern standart olan `AES-256-GCM + PBKDF2` ile entropi, çığ etkisi ve anahtar uzayı bakımından nasıl karşılaştırılır?
+
+> **Not:** `10×10 Asal Frekans Matrisi` (`freq_matrix.py`) ana tezin kriptografik güvenlik iddiasının bir parçası değil, yardımcı bir görselleştirme/örnekleme modülü olarak korunmuştur.
+
+## Modüller ve Deneyler
 
 1. **Çift Yöntemli Ses Frekansı (Perde) Algılama (`audio_pitch.py`):**
    - Mikrofon kaydı, WAV dosyası veya sentetik nota üzerinden ses sinyalini analiz eder.
-   - **YIN (zaman uzayı)** ve **HPS-FFT (frekans uzayı)** algoritmalarını bağımsız çalıştırır, tahminleri **sent (cent)** uzayında birleştirir ve **oktav uyuşmazlığı korumasıyla** yanlış ortalama alınmasını önler.
-2. **10×10 Asal Frekans Matrisi (`freq_matrix.py`):**
-   - $f(m) = 440 \cdot 2^{(m-69)/12}$ formülüyle MIDI 12–111 arası 100 notayı 10×10 matrise yerleştirir.
-   - Frekansın tam sayı kısmının (`int(Hz)`) asal olup olmamasına göre hücreleri kodlar (**Asal → Beyaz**, **Asal Değil → Siyah**) ve CSV/SVG olarak dışa aktarır.
-3. **6×8 Karınca Kolonisi Matris Şifrelemesi & ACO Feromon Simülasyonu (`ant_cipher.py`):**
-   - 29 Türkçe harf + `X, Q, W` + `0–9` rakamları + 6 benzersiz noktalama/boşluk karakteriyle **48 benzersiz hücreli (%100 veri kayıpsız / bijektif)** 6×8 matris kullanır.
-   - Anahtar kelimenin koordinat toplamına ek olarak, algılanan ses frekansı ve asallık özelliğinden türetilen **akustik feromon kayması** uygular.
-   - Gerçek Karınca Koloni Optimizasyonu (ACO) feromon ısı haritası ve adım adım modüler aritmetik tablosu üretir.
-4. **AES-256-GCM Şifreli QR Kod Üretimi ve OpenCV ile Çözme (`qr_crypto.py`):**
-   - Şifreli karınca metnini, tam hassasiyetli ses frekansını, nota adını, asallık durumunu ve SHA-256 yol özetini **AES-256-GCM + PBKDF2-HMAC-SHA256** ile mühürleyip **taranabilir QR koda (PNG/SVG)** dönüştürür.
-   - İsteğe bağlı **Akustik Nota Kilidi** ile QR kodun yalnızca doğru parola **ve** eşleşen müzik notası/frekansı verildiğinde açılmasını sağlar.
+   - **YIN (zaman uzayı)** ve **HPS-FFT (frekans uzayı)** algoritmalarını bağımsız çalıştırır, tahminleri **sent (cent)** uzayında karşılaştırır ve **oktav uyuşmazlığı koruması** uygular.
+2. **Tekrarlanabilir TÜBİTAK Deneyleri (`deneyler/calistir.py`):**
+   - **Deney 1 (SNR Testi):** Temiz, 20, 10, 5 ve 0 dB beyaz gürültü altında `YIN`, `HPS-FFT` ve `Hibrit` başarısını/oktav hatasını ölçer.
+   - **Deney 2 (Dürüst Kriptografik Karşılaştırma):** Sezar, Karınca 6×8, Karınca+Ses ve AES-256-GCM için entropi ve çığ etkisini karşılaştırır.
+   - **Deney 3 (Akustik Kilit Benzetimi):** 10 dB gürültü ve ±0…±60 sent akort sapmasında doğru kabul/ret oranlarını ölçer.
+   - Güncel çıktılar ve grafikler: [deneyler/cikti/DENEY_RAPORU.md](deneyler/cikti/DENEY_RAPORU.md).
+3. **6×8 Karınca Kolonisi Matris Şifrelemesi (`ant_cipher.py` — Karşılaştırma / Kontrol Modeli):**
+   - 48 benzersiz hücreli (%100 veri kayıpsız / bijektif) 6×8 matris ve akustik kayma modeli. Modern şifreleme standardı değildir; eğitsel ve karşılaştırmalı model olarak kullanılır.
+4. **AES-256-GCM Şifreli QR Kod (`qr_crypto.py`):**
+   - Gerçek kriptografik güvenlik sağlayan **AES-256-GCM + PBKDF2-HMAC-SHA256** dış zarfı ve isteğe bağlı ikincil **Akustik Nota Kilidi**.
    - Yüklenen QR görsellerini doğrudan **OpenCV** ile okuyup geri çözer.
-5. **Görselleştirme & Kriptanaliz (`visualize.py`, `security.py`):**
-   - Rapor için **Görsel 2 (6×8 Karınca Yolu ve Feromon Haritası)** ve **Görsel 4 (Harfsiz Gizli Karınca Deseni)** PNG çıktılarını üretir.
-   - Sezar şifrelemesi ile Karınca-Frekans modelini **Shannon entropisi** ve **çığ etkisi (avalanche effect)** açısından karşılaştırır.
+5. **Yardımcı Görselleştirme (`freq_matrix.py`, `visualize.py`, `security.py`):**
+   - 10×10 Asal Frekans Matrisi (CSV/SVG yardımcı görselleştirme), karınca yolu haritası ve karşılaştırma grafikleri.
 
 ## Çalıştırma (Windows)
 
@@ -35,7 +40,13 @@ Gerekli tüm Python paketleri `.venv` sanal ortamına kurulmuştur.
 ```
 Tarayıcı otomatik olarak `http://127.0.0.1:8000/` adresinde açılır.
 
-### 2. Komut Satırı (CLI) Kullanımı
+### 2. TÜBİTAK Deneylerini Çalıştırma (Tablo + Grafik + Rapor)
+```powershell
+.\.venv\Scripts\python.exe deneyler/calistir.py
+```
+Çıktılar `deneyler/cikti/` klasörüne CSV, PNG ve `DENEY_RAPORU.md` olarak kaydedilir.
+
+### 3. Komut Satırı (CLI) Kullanımı
 ```powershell
 # Ses frekansı algılama doğrulama testi
 .\.venv\Scripts\python.exe -m karinca_frekans synth-test

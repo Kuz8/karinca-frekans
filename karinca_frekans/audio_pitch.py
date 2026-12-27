@@ -400,13 +400,23 @@ def fuse_estimates(
         abs(abs_diff - 1200.0) <= 130.0 or abs(abs_diff - 2400.0) <= 150.0
     )
     if is_octave_mismatch:
-        # Oktav hatasında ortalama alınmaz! YIN zaman uzayında temel periyoda
-        # daha duyarlıdır; güveni yüksekse onu, değilse daha yüksek güvenli modeli seç.
-        chosen = yin.hz if yin.confidence >= hps.confidence - 0.15 else hps.hz
+        # Oktav hatasında ortalama alınmaz!
+        # Deney 1 bulgusu: Yüksek gürültüde (SNR ≤ 5 dB) YIN'in güven skoru
+        # 0.85'in altına düşer ve CMNDF minimumu alt harmoniklere (f/2, f/3) kayar.
+        # Bu durumda frekans uzayındaki HPS-FFT daha kararlıdır.
+        if yin.confidence < 0.85 and hps.confidence >= 0.50:
+            chosen = hps.hz
+        else:
+            chosen = yin.hz if yin.confidence >= hps.confidence - 0.15 else hps.hz
         return float(chosen), round(diff_cents, 2), "oktav_koruma", True
 
-    # Genel uyuşmazlık: daha yüksek güvenli tahmini seç (ortalama alma)
-    chosen = yin.hz if yin.confidence >= hps.confidence else hps.hz
+    # Genel uyuşmazlık: ortalama alınmaz.
+    # YIN gürültü nedeniyle düşük güvenli (< 0.85) olduğunda alt harmonik
+    # (ör. f/3) hatası yapabildiğinden HPS-FFT tercih edilir.
+    if yin.confidence < 0.85 and hps.confidence >= 0.50:
+        chosen = hps.hz
+    else:
+        chosen = yin.hz if yin.confidence >= hps.confidence else hps.hz
     return float(chosen), round(diff_cents, 2), "tek_model", False
 
 

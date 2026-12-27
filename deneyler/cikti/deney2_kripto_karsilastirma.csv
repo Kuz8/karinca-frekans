@@ -1,0 +1,5 @@
+yontem,birim,entropi,maks_entropi,entropi_orani_pct,anahtar_cig_etkisi_pct,mesaj_cig_etkisi_pct,guvenlik_rolu
+Sezar (+3),karakter,4.2159,5.585,75.5,100.0,0.85,Eğitsel / Anında kırılır (48 anahtar)
+Karınca 6×8 (Klasik),karakter,5.1316,5.585,91.9,8.47,0.85,Eğitsel / Klasik ikame (modern standart değil)
+Karınca 6×8 + Ses Frekansı,karakter,5.327,5.585,95.4,8.47,0.85,Eğitsel / Ek katman (~100 nota kolay denenir)
+AES-256-GCM (Dış Zarf),bayt/bit,6.7771,8.0,84.7,49.91,5.57,"Gerçek kriptografik güvenlik (2^256, QR=615B)"

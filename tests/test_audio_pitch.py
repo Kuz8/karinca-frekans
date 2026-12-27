@@ -59,3 +59,20 @@ def test_silence_returns_not_detected():
     res = analyze_audio(silent, DEFAULT_SAMPLE_RATE)
     assert res.detected is False
     assert res.fusion_status == "sessiz"
+
+
+def test_noisy_yin_subharmonic_prefers_hps():
+    # SNR <= 5 dB altında YIN güveni < 0.85 düşüp alt harmonik (f/2 veya f/3) seçebilir.
+    yin = MethodEstimate("YIN", 146.7, 0.78, [146.7])
+    hps = MethodEstimate("HPS-FFT", 440.0, 0.69, [440.0])
+    fused, _, status, guard = fuse_estimates(yin, hps)
+    assert fused == 440.0
+    assert status == "tek_model"
+    assert guard is False
+
+    # 1 oktav alt harmonik durumu (f/2)
+    yin_oct = MethodEstimate("YIN", 220.0, 0.78, [220.0])
+    fused_oct, _, status_oct, guard_oct = fuse_estimates(yin_oct, hps)
+    assert fused_oct == 440.0
+    assert status_oct == "oktav_koruma"
+    assert guard_oct is True
